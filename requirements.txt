@@ -1,4 +1,4 @@
 # Tested remote-worker environment: Python 3.12, PyTorch 2.14.1+cpu.
 # Install torch from the CPU wheel index first; see README.md.
 kokoro==0.9.4
-numpy>=1.26,<3
+numpy>=2.5.5,<3
