@@ -1,0 +1,3 @@
+# Replace the placeholder with the public key generated on the Hermes host.
+# This key is deliberately limited to the single local Kokoro destination.
+restrict,port-forwarding,permitopen="127.0.0.1:8765" ssh-ed25519 AAAA... hermes-kokoro-beast

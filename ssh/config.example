@@ -1,0 +1,10 @@
+Host beast-kokoro
+    HostName BEAST-HOSTNAME-OR-IP
+    User REMOTE-USER
+    IdentityFile ~/.ssh/id_ed25519_kokoro_beast
+    IdentitiesOnly yes
+    StrictHostKeyChecking yes
+    UserKnownHostsFile ~/.ssh/known_hosts
+    ServerAliveInterval 30
+    ServerAliveCountMax 3
+    ExitOnForwardFailure yes

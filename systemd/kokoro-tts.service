@@ -1,0 +1,14 @@
+[Unit]
+Description=Persistent Kokoro TTS worker
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/kokoro-tts
+Environment=PYTHONUNBUFFERED=1
+ExecStart=%h/kokoro-tts/.venv/bin/python %h/kokoro-tts/kokoro_worker.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=default.target
