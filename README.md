@@ -159,7 +159,7 @@ The response has a framed JSON header, such as `{"ok":true,"bytes":302444}`, fol
 
 ## Related writing
 
-The companion blog draft is in [`docs/BLOG_POST.md`](docs/BLOG_POST.md). Its published location will be [Kokoro TTS on the Beast: Persistent, Private, and Much Less Painful](BLOG_POST_URL). Replace `BLOG_POST_URL` after publishing the article. The post contains a separate `REPO_URL` placeholder for this repository.
+Read the companion article: [Kokoro TTS on the Beast: Persistent, Private, and Much Less Painful](https://www.saltyoldgeek.com/posts/kokoro-tts-on-the-beast/). The source draft remains in [`docs/BLOG_POST.md`](docs/BLOG_POST.md).
 
 ## License
 
