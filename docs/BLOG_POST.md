@@ -215,7 +215,7 @@ The first three tests confirmed a valid 24 kHz mono WAV all the way through the 
 
 ## Project files
 
-The reusable worker, client, service templates, and setup notes are available at [the companion repository](REPO_URL). Replace `REPO_URL` with the final GitHub URL before publishing this post.
+The reusable worker, client, service templates, and setup notes are available at [the companion repository](https://github.com/Blacknight318/kokoro-hermes-remote-worker).
 
 ## In closing
 
